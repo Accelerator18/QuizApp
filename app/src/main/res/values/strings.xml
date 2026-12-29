@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="title">Викторина по Android</string>
+    <string name="question">Какой язык разметки используется для описания этого экрана?</string>
+    <string name="xml_answer">XML</string>
+    <string name="java_answer">Java</string>
+    <string name="correct">Верно! Экран описан в activity_main.xml.</string>
+    <string name="retry">На Java написана логика. Попробуйте ещё раз.</string>
+</resources>

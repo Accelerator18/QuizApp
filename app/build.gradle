@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ru.naomipea.quizapp'
+    compileSdk 31
+
+    defaultConfig {
+        applicationId 'ru.naomipea.quizapp'
+        minSdk 23
+        targetSdk 31
+        versionCode 1
+        versionName '1.0'
+    }
+}
